@@ -2,7 +2,7 @@
 
 Trabajo voluntario de ampliación de prácticas de **Ingeniería de Servidores (ISE)** — Universidad de Granada (Grupo E1).  
 **Autor:** Antonio González Alba  
-**Vídeo-tutorial:** *[Añadir aquí el enlace a YouTube o Google Drive]*
+**Vídeo-tutorial:** 
 
 ---
 
